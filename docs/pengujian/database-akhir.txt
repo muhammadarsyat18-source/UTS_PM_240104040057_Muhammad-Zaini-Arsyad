@@ -1,0 +1,5 @@
+(2, 'Lampu ruang baca redup', 'Penerangan', 'Ruang Baca', 'Dua lampu di dekat rak buku tampak redup.', 1795945508973)
+(3, 'Lantai lorong licin', 'Kebersihan', 'Lorong Timur', 'Air menggenang di jalur masuk lorong timur.', 1795945651771)
+(4, 'Kursi diskusi goyah diperiksa', 'Perabot', 'Ruang Diskusi', 'Satu kaki kursi dekat jendela tidak stabil.', 1795945681185)
+(5, 'Wifi lab terputus', 'Jaringan', 'Lab Komputer', 'Koneksi terputus beberapa kali saat praktikum.', 1795945716670)
+(7, 'Stopkontak lab longgar', 'Lainnya', 'Lab Dasar', 'Penutup stopkontak longgar pada sisi meja.', 1795945870858)

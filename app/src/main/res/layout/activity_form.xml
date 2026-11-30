@@ -1,0 +1,21 @@
+<?xml version="1.0" ?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <ScrollView android:id="@+id/formScroll" android:layout_width="match_parent"
+        android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/titleBar" style="@style/Hero" android:text="Tambah Catatan"/>
+        <TextView android:id="@+id/labelJudul" style="@style/Field" android:labelFor="@id/judul" android:text="Judul * (5–100 karakter)"/>
+        <EditText android:id="@+id/judul" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:saveEnabled="true" android:imeOptions="flagNoExtractUi" android:hint="Contoh: Lampu ruang baca padam" android:textColor="#183333" android:textColorHint="#50615F" android:inputType="textCapSentences" android:gravity="top|start" android:singleLine="true"/>
+        <TextView android:id="@+id/labelKategori" style="@style/Field" android:labelFor="@id/kategori" android:text="Kategori *"/>
+        <Spinner android:id="@+id/kategori" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:spinnerMode="dialog" android:prompt="@string/kategori"/>
+        <TextView android:id="@+id/labelLokasi" style="@style/Field" android:labelFor="@id/lokasi" android:text="Lokasi * (3–80 karakter)"/>
+        <EditText android:id="@+id/lokasi" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:saveEnabled="true" android:imeOptions="flagNoExtractUi" android:hint="Gedung atau nama ruangan" android:textColor="#183333" android:textColorHint="#50615F" android:inputType="textCapWords" android:gravity="top|start" android:singleLine="true"/>
+        <TextView android:id="@+id/labelDeskripsi" style="@style/Field" android:labelFor="@id/deskripsi" android:text="Deskripsi * (20–500 karakter)"/>
+        <EditText android:id="@+id/deskripsi" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="52dp" android:saveEnabled="true" android:imeOptions="flagNoExtractUi" android:hint="Jelaskan kondisi fasilitas" android:textColor="#183333" android:textColorHint="#50615F" android:inputType="textMultiLine|textCapSentences" android:gravity="top|start" android:singleLine="false"/>
+        <TextView android:id="@+id/pesan" style="@style/Error" android:text=""/>
+        <Button android:id="@+id/save" style="@style/Primary" android:text="Simpan ke Perangkat"/>
+        <Button android:id="@+id/cancel" style="@style/Secondary" android:text="Kembali"/>
+    </LinearLayout>
+    </ScrollView>
+</FrameLayout>

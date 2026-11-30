@@ -1,0 +1,75 @@
+--------- beginning of main
+11-29 09:44:12.729 12742 12742 I KampusCare: MainActivity onCreate, restored=false
+11-29 09:44:12.870 12742 12742 I KampusCare: MainActivity onStart
+11-29 09:44:23.149 12742 12742 I KampusCare: FormActivity onCreate, restored=false
+11-29 09:44:23.824 12742 12742 I KampusCare: MainActivity onStop
+11-29 09:44:40.982 12742 12742 I KampusCare: MainActivity onStart
+11-29 09:44:43.830 12742 12742 I KampusCare: FormActivity onCreate, restored=false
+11-29 09:44:43.964 12742 12742 I KampusCare: FormActivity onStop
+11-29 09:44:44.454 12742 12742 I KampusCare: MainActivity onStop
+11-29 09:45:09.030 12742 12742 I KampusCare: MainActivity onStart
+11-29 09:45:09.638 12742 12742 I KampusCare: FormActivity onStop
+11-29 09:45:18.524 12742 12742 I KampusCare: MainActivity onStop
+11-29 09:47:01.224 14457 14457 I KampusCare: MainActivity onCreate, restored=false
+11-29 09:47:01.286 14457 14457 I KampusCare: MainActivity onStart
+11-29 09:47:06.776 14457 14457 I KampusCare: FormActivity onCreate, restored=false
+11-29 09:47:07.487 14457 14457 I KampusCare: MainActivity onStop
+11-29 09:47:31.826 14457 14457 I KampusCare: MainActivity onStart
+11-29 09:47:32.351 14457 14457 I KampusCare: FormActivity onStop
+11-29 09:47:36.481 14457 14457 I KampusCare: FormActivity onCreate, restored=false
+11-29 09:47:37.099 14457 14457 I KampusCare: MainActivity onStop
+11-29 09:48:01.226 14457 14457 I KampusCare: MainActivity onStart
+11-29 09:48:01.773 14457 14457 I KampusCare: FormActivity onStop
+11-29 09:48:05.992 14457 14457 I KampusCare: FormActivity onCreate, restored=false
+11-29 09:48:06.569 14457 14457 I KampusCare: MainActivity onStop
+11-29 09:48:36.735 14457 14457 I KampusCare: MainActivity onStart
+11-29 09:48:37.284 14457 14457 I KampusCare: FormActivity onStop
+11-29 09:48:41.413 14457 14457 I KampusCare: FormActivity onCreate, restored=false
+11-29 09:48:41.972 14457 14457 I KampusCare: MainActivity onStop
+11-29 09:49:06.060 14457 14457 I KampusCare: MainActivity onStart
+11-29 09:49:06.588 14457 14457 I KampusCare: FormActivity onStop
+11-29 09:49:17.551 14457 14457 I KampusCare: FormActivity onCreate, restored=false
+11-29 09:49:18.155 14457 14457 I KampusCare: MainActivity onStop
+11-29 09:49:25.724 14457 14457 I KampusCare: FormActivity onStop
+11-29 09:49:25.725 14457 14457 I KampusCare: FormActivity onSaveInstanceState
+11-29 09:49:25.769 14457 14457 I KampusCare: FormActivity onCreate, restored=true
+11-29 09:49:29.164 14457 14457 I KampusCare: FormActivity onStop
+11-29 09:49:29.164 14457 14457 I KampusCare: FormActivity onSaveInstanceState
+11-29 09:49:29.190 14457 14457 I KampusCare: FormActivity onCreate, restored=true
+11-29 09:49:34.340 14457 14457 I KampusCare: MainActivity onStart
+11-29 09:49:34.875 14457 14457 I KampusCare: FormActivity onStop
+11-29 09:50:07.385 16401 16401 I KampusCare: MainActivity onCreate, restored=false
+11-29 09:50:07.447 16401 16401 I KampusCare: MainActivity onStart
+11-29 09:50:19.496 16401 16401 I KampusCare: FormActivity onCreate, restored=false
+11-29 09:50:20.473 16401 16401 I KampusCare: FormActivity onStop
+11-29 09:50:27.956 16401 16401 I KampusCare: MainActivity onStop
+11-29 09:50:27.999 16401 16401 I KampusCare: MainActivity onCreate, restored=true
+11-29 09:50:28.011 16401 16401 I KampusCare: MainActivity onStart
+11-29 09:50:28.061 16401 16401 I KampusCare: MainActivity onStop
+11-29 09:50:28.131 16401 16401 I KampusCare: MainActivity onCreate, restored=true
+11-29 09:50:28.143 16401 16401 I KampusCare: MainActivity onStart
+11-29 09:50:28.183 16401 16401 I KampusCare: MainActivity onStop
+11-29 09:50:28.212 16401 16401 I KampusCare: MainActivity onCreate, restored=true
+11-29 09:50:28.242 16401 16401 I KampusCare: MainActivity onStart
+11-29 09:50:28.841 16401 16401 I KampusCare: MainActivity onStop
+11-29 09:50:28.869 16401 16401 I KampusCare: MainActivity onCreate, restored=true
+11-29 09:50:28.877 16401 16401 I KampusCare: MainActivity onStart
+11-29 09:50:31.304 16401 16401 I KampusCare: FormActivity onCreate, restored=false
+11-29 09:50:31.918 16401 16401 I KampusCare: MainActivity onStop
+11-29 09:50:42.446 16401 16401 I KampusCare: MainActivity onStart
+11-29 09:50:42.767 16401 16401 I KampusCare: MainActivity onStop
+11-29 09:50:42.851 16401 16401 I KampusCare: MainActivity onCreate, restored=true
+11-29 09:50:42.875 16401 16401 I KampusCare: MainActivity onStart
+11-29 09:50:43.010 16401 16401 I KampusCare: MainActivity onStop
+11-29 09:50:43.048 16401 16401 I KampusCare: MainActivity onCreate, restored=true
+11-29 09:50:43.060 16401 16401 I KampusCare: MainActivity onStart
+11-29 09:50:43.697 16401 16401 I KampusCare: MainActivity onStop
+11-29 09:50:43.746 16401 16401 I KampusCare: MainActivity onCreate, restored=true
+11-29 09:50:43.755 16401 16401 I KampusCare: MainActivity onStart
+11-29 09:50:44.189 16401 16401 I KampusCare: FormActivity onStop
+11-29 09:50:46.080 16401 16401 I KampusCare: FormActivity onCreate, restored=false
+11-29 09:50:46.637 16401 16401 I KampusCare: MainActivity onStop
+11-29 09:51:10.938 16401 16401 I KampusCare: MainActivity onStart
+11-29 09:51:11.490 16401 16401 I KampusCare: FormActivity onStop
+11-29 09:51:13.867 17388 17388 I KampusCare: MainActivity onCreate, restored=false
+11-29 09:51:13.945 17388 17388 I KampusCare: MainActivity onStart

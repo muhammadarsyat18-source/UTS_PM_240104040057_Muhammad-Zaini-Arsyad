@@ -1,0 +1,12 @@
+<?xml version="1.0" ?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:id="@+id/headline" style="@style/Hero" android:text="KampusCare"/>
+        <TextView android:id="@+id/intro" style="@style/Body" android:text="Temukan, catat, dan pantau masalah fasilitas kampus dari perangkat ini."/>
+        <TextView android:id="@+id/jumlah" style="@style/Heading" android:text="Memuat catatan…"/>
+        <TextView android:id="@+id/emptyHint" style="@style/Body" android:text="Belum ada catatan. Tambahkan temuan pertama."/>
+        <Button android:id="@+id/add" style="@style/Primary" android:text="Tambah Catatan"/>
+        <Button android:id="@+id/list" style="@style/Secondary" android:text="Lihat Daftar"/>
+        <Button android:id="@+id/settings" style="@style/Secondary" android:text="Pengaturan"/>
+    </LinearLayout>
+</ScrollView>

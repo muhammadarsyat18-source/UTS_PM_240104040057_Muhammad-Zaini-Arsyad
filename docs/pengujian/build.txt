@@ -1,0 +1,5 @@
+KampusCare · Muhammad Zaini Arsyad · 240104040057
+29 November 2026
+Gradle 8.13, JDK 17. assembleDebug dan testDebugUnitTest berhasil.
+RepositoryTest: 5 pengujian dijalankan, 0 gagal, 0 error, 0 dilewati.
+APK debug SHA-256: ce1c4999853be4b7813f6b419b7129052b5969bfcf3cdc5f37f14dde8d8489dc
